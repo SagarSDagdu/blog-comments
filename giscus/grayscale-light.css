@@ -1,0 +1,73 @@
+/* Grayscale light theme for giscus — matches sagardagdu.com palette.
+   Values mirror the site's --color-* tokens (src/styles/global.css) so the
+   comment box blends into the page. No chromatic accents. */
+main {
+	/* code blocks inside comments — grayscale, no syntax colors */
+	--color-prettylights-syntax-comment: oklch(55% 0 0);
+	--color-prettylights-syntax-constant: oklch(26% 0 0);
+	--color-prettylights-syntax-entity: oklch(30% 0 0);
+	--color-prettylights-syntax-storage-modifier-import: oklch(26% 0 0);
+	--color-prettylights-syntax-entity-tag: oklch(20% 0 0);
+	--color-prettylights-syntax-keyword: oklch(26% 0 0);
+	--color-prettylights-syntax-string: oklch(40% 0 0);
+	--color-prettylights-syntax-variable: oklch(33% 0 0);
+	--color-prettylights-syntax-markup-heading: oklch(20% 0 0);
+	--color-prettylights-syntax-markup-bold: oklch(20% 0 0);
+	--color-prettylights-syntax-markup-italic: oklch(30% 0 0);
+
+	/* foreground */
+	--color-fg-default: oklch(26.99% 0.0096 235.05);
+	--color-fg-muted: oklch(44.6% 0.03 256.802);
+	--color-fg-subtle: oklch(55% 0.02 256);
+	--color-fg-on-emphasis: oklch(99% 0 0);
+
+	/* surfaces */
+	--color-canvas-default: oklch(98.48% 0 0);
+	--color-canvas-overlay: oklch(100% 0 0);
+	--color-canvas-inset: oklch(96.3% 0 0);
+	--color-canvas-subtle: oklch(96.3% 0 0);
+
+	/* borders */
+	--color-border-default: oklch(90% 0 0);
+	--color-border-muted: oklch(93.5% 0 0);
+
+	/* neutral fills */
+	--color-neutral-muted: oklch(85% 0 0 / 0.5);
+	--color-neutral-subtle: oklch(96% 0 0 / 0.6);
+	--color-neutral-emphasis: oklch(45% 0 0);
+	--color-neutral-emphasis-plus: oklch(30% 0 0);
+
+	/* accents (links, focus) — near-black instead of GitHub blue */
+	--color-accent-fg: oklch(30% 0 0);
+	--color-accent-emphasis: oklch(18.15% 0 0);
+	--color-accent-muted: oklch(80% 0 0);
+	--color-accent-subtle: oklch(95% 0 0);
+
+	--color-success-fg: oklch(40% 0 0);
+	--color-danger-fg: oklch(45% 0 0);
+
+	/* secondary buttons */
+	--color-btn-text: oklch(26.99% 0.0096 235.05);
+	--color-btn-bg: oklch(98.48% 0 0);
+	--color-btn-border: oklch(88% 0 0);
+	--color-btn-hover-bg: oklch(95% 0 0);
+	--color-btn-hover-border: oklch(82% 0 0);
+	--color-btn-active-bg: oklch(93% 0 0);
+	--color-btn-active-border: oklch(80% 0 0);
+
+	/* primary button (the "Sign in with GitHub" button) — dark, not green */
+	--color-btn-primary-text: oklch(99% 0 0);
+	--color-btn-primary-bg: oklch(18.15% 0 0);
+	--color-btn-primary-border: transparent;
+	--color-btn-primary-hover-bg: oklch(30% 0 0);
+	--color-btn-primary-hover-border: transparent;
+	--color-btn-primary-selected-bg: oklch(25% 0 0);
+	--color-btn-primary-disabled-text: oklch(99% 0 0 / 0.6);
+	--color-btn-primary-disabled-bg: oklch(60% 0 0);
+
+	/* reactions */
+	--color-social-reaction-bg-hover: oklch(92% 0 0);
+	--color-social-reaction-bg-reacted-hover: oklch(88% 0 0);
+
+	color-scheme: light;
+}
